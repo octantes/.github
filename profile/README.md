@@ -1,3 +1,5 @@
+# the studio
+
 ***independent design and software studio based in argentina - building a new foundation for the web***
 
 The web's greatest strengths are its portability, responsiveness, and ease of distribution.
