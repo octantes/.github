@@ -1,4 +1,4 @@
-# the studio
+# octantes
 
 ***independent design and software studio based in argentina - building a new foundation for the web***
 
